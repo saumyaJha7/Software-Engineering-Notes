@@ -39,7 +39,21 @@ tags:
 
 ![url_shortener_1.png](../../../../excalidraw/url_shortener_1.png)
 ![url_shortener_2.png](../../../../excalidraw/url_shortener_2.png)
+
+- in third step we are doing encryption not encoding ( one way only )
+- and storing map list 
+
 ![url_shortener_3.png](../../../../excalidraw/url_shortener_3.png)
+
+- user stored some url in db
+- db gave us unique id
+- let say 79 
+- we will make the url as "our.url/79"
+- but will encrypt this 79 and get some bit code 
+- and will show user "our.url/bp" 
+- now when user will ask for /bp , we will check the map 
+- get the actual url and redirect it 
+
 ![url_shortener_4.png](../../../../excalidraw/url_shortener_4.png)
 ![url_shortener_5.png](../../../../excalidraw/url_shortener_5.png)
 ![url_shortener_6.png](../../../../excalidraw/url_shortener_6.png)
