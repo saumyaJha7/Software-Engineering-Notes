@@ -14,3 +14,24 @@ tags:
 
 ## 2. Temperature : personality alter krna 
 
+
+![temperature.png](../../../../excalidraw/temperature.png)
+
+
+
+### so use-case ??
+
+
+#### if doctor agent  ->  T = 0
+
+#### but if story-teller agent -> T = 2
+
+
+
+so .... 
+
+
+#### System Role : behaviour or relationship 
+#### Temperature : personality 
+
+( while answering )
